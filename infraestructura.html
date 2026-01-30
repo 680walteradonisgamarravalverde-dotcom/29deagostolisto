@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="/imagnes/logo colegio.png"
+            type="image/x-icon">
+        <title>Infraestructura | U.E. "29 de Agosto"</title>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@700&display=swap"
+            rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <style>
+        :root {
+            --primary: #0056b3;
+            --secondary: #ffcc00;
+            --dark: #1a252f;
+        }
+
+        body { font-family: 'Poppins', sans-serif; background-color: #fcfcfc; color: #444; }
+        
+        .img-standard {
+            width: 100%;
+            height: 350px !important;
+            object-fit: cover;
+            border-bottom: 5px solid var(--secondary);
+        }
+
+    
+        .hero-banner {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+
+        .card-custom { 
+            border: none; 
+            transition: 0.3s; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+            border-radius: 12px; 
+            overflow: hidden; 
+            background: white;
+        }
+        .card-custom:hover { transform: translateY(-10px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+
+        .text-justify { text-align: justify; }
+    </style>
+    </head>
+    <body>
+
+        <nav
+            class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold d-flex align-items-center"
+                    href="index.html">
+                    <img src="/imagnes/logo colegio.png" alt="Logo" width="50"
+                        class="me-2">
+                    <span>U.E. "29 DE AGOSTO"</span>
+                </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link text-white px-3"
+                                href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a
+                                class="nav-link text-white px-3 active fw-bold"
+                                href="infraestructura.html">Infraestructura</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3"
+                                href="docentes.html">Docentes</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3"
+                                href="especialidades.html">Especialidades</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero-banner text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-3">Nuestra Infraestructura</h1>
+                <p class="fs-5 mb-0 opacity-75">Espacios modernos y seguros
+                    diseñados para potenciar el talento de nuestros
+                    estudiantes.</p>
+            </div>
+        </header>
+
+        <main class="container my-5">
+
+            <section class="mb-5">
+                <div class="card card-custom">
+                    <div class="row g-0">
+                        <div class="col-lg-6">
+                            <img src="/imagnes/aulasprincipales1.jpeg"
+                                class="img-standard" alt="Aulas">
+                        </div>
+                        <div
+                            class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-3">
+                                <h2 class="text-primary fw-bold m-0"><i
+                                        class="fas fa-school me-2"></i>Aulas
+                                    Principales</h2>
+                                <button
+                                    class="btn btn-outline-primary btn-sm rounded-circle"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#infoAulas"><i
+                                        class="fas fa-plus"></i></button>
+                            </div>
+                            <p class="text-secondary text-justify">Nuestras
+                                aulas de clase son el núcleo del aprendizaje
+                                teórico. Han sido diseñadas bajo estándares
+                                pedagógicos modernos, garantizando un ambiente
+                                fresco y espacioso que facilita la concentración
+                                y el trabajo colaborativo entre compañeros.</p>
+                            <div class="collapse mt-3" id="infoAulas">
+                                <div
+                                    class="p-3 bg-light rounded border-start border-primary border-4 shadow-sm">
+                                    <p class="small mb-2"><strong>Equipamiento
+                                            Detallado:</strong></p>
+                                    <ul class="small mb-0 text-muted">
+                                        <li>Capacidad para 35 estudiantes con
+                                            distanciamiento adecuado.</li>
+                                        <li>Pizarras de cristal líquido e
+                                            interactivas en áreas clave.</li>
+                                        <li>Ventilación cruzada para mantener
+                                            una temperatura óptima.</li>
+                                        <li>Mobiliario ergonómico que cuida la
+                                            postura del estudiante.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card card-custom">
+                    <div class="row g-0 flex-row-reverse">
+                        <div class="col-lg-6">
+                            <img src="/imagnes/laboratorioinformatica1.jpeg"
+                                class="img-standard" alt="Laboratorio">
+                        </div>
+                        <div
+                            class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-3">
+                                <h2 class="text-dark fw-bold m-0"><i
+                                        class="fas fa-laptop-code me-2 text-primary"></i>Centro
+                                    Tecnológico</h2>
+                                <button
+                                    class="btn btn-outline-primary btn-sm rounded-circle"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#infoLab"><i
+                                        class="fas fa-plus"></i></button>
+                            </div>
+                            <p class="text-secondary text-justify">Como pilar de
+                                nuestra especialidad técnica, el laboratorio de
+                                informática ofrece herramientas digitales de
+                                última generación. Es el lugar donde la teoría
+                                se convierte en práctica mediante el desarrollo
+                                de software y sistemas.</p>
+                            <div class="collapse mt-3" id="infoLab">
+                                <ul class="list-unstyled small text-muted">
+                                    <li class="mb-2"><i
+                                            class="fas fa-check text-success me-2"></i>30
+                                        Computadoras de alto rendimiento para
+                                        programación.</li>
+                                    <li class="mb-2"><i
+                                            class="fas fa-check text-success me-2"></i>Conexión
+                                        estable por fibra óptica de alta
+                                        velocidad.</li>
+                                    <li class="mb-2"><i
+                                            class="fas fa-check text-success me-2"></i>Área
+                                        climatizada para protección de los
+                                        equipos.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card card-custom">
+                    <div class="row g-0">
+                        <div class="col-lg-6">
+                            <img src="/imagnes/auditorio6.jpeg"
+                                class="img-standard" alt="Auditorio">
+                        </div>
+                        <div
+                            class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-3 text-primary">
+                                <h2 class="fw-bold m-0"><i
+                                        class="fas fa-users me-2"></i>Auditorio
+                                    Central</h2>
+                                <button
+                                    class="btn btn-primary btn-sm rounded-circle"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#infoAudio"><i
+                                        class="fas fa-plus"></i></button>
+                            </div>
+                            <p class="text-secondary text-justify">Nuestro
+                                auditorio es el epicentro de la cultura y la
+                                academia. Con capacidad para eventos masivos,
+                                este espacio permite realizar ceremonias de
+                                graduación, charlas magistrales y presentaciones
+                                artísticas con total comodidad.</p>
+                            <div class="collapse mt-3" id="infoAudio">
+                                <div
+                                    class="p-3 bg-light rounded border-start border-primary border-4">
+                                    <p
+                                        class="small text-muted mb-0"><strong>Características:</strong>
+                                        Climatización integral, sillería tipo
+                                        teatro, sistema de audio envolvente y
+                                        proyector de alta definición para
+                                        presentaciones impactantes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card card-custom">
+                    <div class="row g-0 flex-row-reverse">
+                        <div class="col-lg-6">
+                            <img src="/imagnes/canchaconferencia1.jpeg"
+                                class="img-standard" alt="Canchas">
+                        </div>
+                        <div
+                            class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-3 text-success">
+                                <h2 class="fw-bold m-0"><i
+                                        class="fas fa-basketball-ball me-2"></i>Canchas
+                                    Múltiples</h2>
+                                <button
+                                    class="btn btn-outline-success btn-sm rounded-circle shadow-sm"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#infoDep"><i
+                                        class="fas fa-plus"></i></button>
+                            </div>
+                            <p class="text-secondary text-justify">Fomentamos el
+                                deporte como base de una vida sana. Nuestro
+                                complejo deportivo techado permite que los
+                                estudiantes practiquen fútbol, básquet y vóley
+                                sin importar las condiciones climáticas
+                                externas.</p>
+                            <div class="collapse mt-2" id="infoDep">
+                                <p class="small text-muted"><strong>Uso
+                                        Polivalente:</strong> Equipado con
+                                    iluminación LED para eventos nocturnos y
+                                    graderíos amplios para la hinchada durante
+                                    los torneos internos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card card-custom">
+                    <div class="row g-0">
+                        <div class="col-lg-6">
+                            <img src="/imagnes/comedor1.jpeg"
+                                class="img-standard" alt="Comedor">
+                        </div>
+                        <div
+                            class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-3 text-danger">
+                                <h2 class="fw-bold m-0"><i
+                                        class="fas fa-utensils me-2"></i>Comedor
+                                    Estudiantil</h2>
+                                <button
+                                    class="btn btn-danger btn-sm rounded-circle"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#infoCom"><i
+                                        class="fas fa-plus"></i></button>
+                            </div>
+                            <p class="text-secondary text-justify">La nutrición
+                                es clave para el rendimiento académico. El
+                                comedor escolar ofrece un espacio limpio y
+                                ordenado donde los alumnos pueden disfrutar de
+                                sus alimentos bajo estrictas normas de
+                                bioseguridad.</p>
+                            <div class="collapse mt-3" id="infoCom">
+                                <p class="small text-muted">Contamos con
+                                    personal capacitado en manipulación de
+                                    alimentos y menús supervisados para asegurar
+                                    una dieta equilibrada para nuestra
+                                    comunidad.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-5">
+                <div class="card card-custom">
+                    <div class="row g-0 flex-row-reverse">
+                        <div class="col-lg-6">
+                            <img src="/imagnes/agropecuaria2.jpeg"
+                                class="img-standard" alt="Taller Agro">
+                        </div>
+                        <div
+                            class="col-lg-6 p-4 p-md-5 d-flex flex-column justify-content-center">
+                            <div
+                                class="d-flex justify-content-between align-items-center mb-3 text-warning">
+                                <h2 class="fw-bold m-0"><i
+                                        class="fas fa-tractor me-2"></i>Taller
+                                    Agropecuario</h2>
+                                <button
+                                    class="btn btn-warning btn-sm rounded-circle"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#infoAgro"><i
+                                        class="fas fa-plus"></i></button>
+                            </div>
+                            <p class="text-secondary text-justify">Nuestro
+                                taller es el corazón de la especialidad técnica
+                                agropecuaria. Aquí los estudiantes entran en
+                                contacto directo con la tierra y las
+                                herramientas, aprendiendo procesos productivos
+                                reales y sostenibles.</p>
+                            <div class="collapse mt-3" id="infoAgro">
+                                <p class="small text-muted"><strong>Zonas de
+                                        Práctica:</strong> Parcelas de cultivo,
+                                    área de herramientas pesadas y módulos de
+                                    experimentación para el manejo técnico del
+                                    cacao y otros productos locales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer
+            class="bg-dark text-white pt-5 pb-3 mt-5 border-top border-warning border-4">
+            <div class="container text-center text-md-start">
+                <div class="row g-4 justify-content-between">
+                    <div class="col-md-5">
+                        <h5 class="text-warning fw-bold mb-3">U.E.
+                            "29 DE AGOSTO"</h5>
+                        <p class="small opacity-75">Formando técnicos líderes
+                            con excelencia humana y profesional en Mata de
+                            Cacao.</p>
+                        <div
+                            class="d-flex justify-content-center justify-content-md-start gap-3 mt-3">
+                            <a href="https://www.facebook.com/UE29AGOSTO"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-light btn-sm rounded-circle">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+
+                            <a
+                                href="https://www.instagram.com/reel/DChAoknuuTC/?igsh=NWM5aGV0aWRvZG9r"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-light btn-sm rounded-circle">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a
+                                href="https://youtube.com/shorts/LTWXCLWZ3tI?feature=shared"
+                                target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline-light btn-sm rounded-circle">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <h5 class="fw-bold mb-3">Contacto Rápido</h5>
+                        <ul class="list-unstyled small opacity-75">
+                            <li class="mb-2"><i
+                                    class="fas fa-map-marker-alt text-warning me-2"></i>
+                                Mata de Cacao, Babahoyo</li>
+                            <li class="mb-2"><i
+                                    class="fas fa-phone text-warning me-2"></i>
+                                (05) 212-3456</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-4 opacity-25">
+                <p class="text-center small opacity-50 mb-0">© 2026 U.E.
+                    "29 de Agosto" - Infraestructura Institucional</p>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
